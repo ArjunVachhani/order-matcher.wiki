@@ -1,5 +1,3 @@
-# Introduction
-
 ## Terminology
 
 ### Order
@@ -7,7 +5,7 @@ Order is an intent to buy or sell a specific quantity of stock. The order includ
 
 
 ### PriceLevel
-PriceLevel or DepthLevel is a collection of orders with the same price. One PriceLevel can contain one or multiple orders with the same price. PriceLevels are maintained for Open orders as well as Stop Orders.
+PriceLevel or DepthLevel is a collection of orders at the same price. One PriceLevel can contain one or multiple orders at the same price. PriceLevels are maintained for Open orders as well as Stop Orders.
 
 ### OrderBook
 OrderBook maintains a list of open orders. One OrderBook contains 4 List of PriceLevels. each PriceLevel can have one or more orders. 
