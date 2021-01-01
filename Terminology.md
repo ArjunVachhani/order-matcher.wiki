@@ -16,4 +16,6 @@ OrderBook maintains a list of open orders. One OrderBook contains 4 List of Pric
  4. Stop Ask Price Levels
 
 ### MatchingEngine
-MatchingEngine is responsible for order execution. Each MatchingEngine Instance internally maintains OrderBook. it exposes method to add new order and cancel the order. it also triggers events when order is matched, moved out of stop side to open order side and when order is canceled.
+MatchingEngine is responsible for order execution. Each MatchingEngine Instance internally maintains OrderBook. it exposes method to add new order and cancel the order. it also triggers events when order is matched, moved out of stop side(stop bid,stop ask) and placed to open order(bid, ask) side and when order is canceled.
+
+### TradeListener
