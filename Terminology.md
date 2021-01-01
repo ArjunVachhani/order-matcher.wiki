@@ -1,5 +1,3 @@
-## Terminology
-
 ### Order
 Order is an intent to buy or sell a specific quantity of stock. The order includes information such as OrderId, Price, Quantity, Side(buy/sell), etc.
 
